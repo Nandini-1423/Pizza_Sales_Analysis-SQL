@@ -7,21 +7,6 @@
 
 - The objective is to use SQL to analyze pizza sales data and answer key business questions related to orders, revenue, product categories, and time-based demand.
 
-
-- Analyzed a real-world pizza sales dataset using SQL to understand customer ordering patterns and business performance.
-
-- Retrieved total orders and calculated overall revenue to evaluate sales volume and profitability.
-
-- Identified the highest-priced pizza and the most commonly ordered pizza size to study pricing and customer preferences.
-
-- Extracted the top 5 most ordered pizza types and the top 3 pizzas by revenue to highlight best-selling products.
-
-- Performed multi-table joins to analyze category-wise sales and total quantity ordered per pizza category.
-
-- Analyzed hourly order distribution to identify peak business hours and customer ordering behavior.
-
-
-
 ### Tools & Technologies Used
 
  - Database: MySQL / SQL Server
